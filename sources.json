@@ -1,0 +1,920 @@
+{
+  "schema_version": 1,
+  "registry_version": "2026.11.0",
+  "generated_at": "2026-11-28T21:47:17+00:00",
+  "last_updated": "2026-11-29",
+  "groups": [
+    {
+      "key": "sleep",
+      "title": {
+        "en": "Sleep",
+        "zh": "睡眠"
+      }
+    },
+    {
+      "key": "heart",
+      "title": {
+        "en": "Heart Rate & HRV",
+        "zh": "心率与 HRV"
+      }
+    },
+    {
+      "key": "spo2",
+      "title": {
+        "en": "Blood Oxygen (SpO2)",
+        "zh": "血氧 (SpO2)"
+      }
+    },
+    {
+      "key": "temp",
+      "title": {
+        "en": "Body Temperature & Ovulation",
+        "zh": "体温与排卵"
+      }
+    },
+    {
+      "key": "activity",
+      "title": {
+        "en": "Physical Activity",
+        "zh": "身体活动"
+      }
+    },
+    {
+      "key": "bmi",
+      "title": {
+        "en": "Body Mass Index (BMI)",
+        "zh": "身体质量指数 (BMI)"
+      }
+    },
+    {
+      "key": "menstrual",
+      "title": {
+        "en": "Menstrual Cycle",
+        "zh": "月经周期"
+      }
+    },
+    {
+      "key": "nutrition",
+      "title": {
+        "en": "Nutrition & Supplements",
+        "zh": "营养与补剂"
+      }
+    },
+    {
+      "key": "preconception",
+      "title": {
+        "en": "Preconception",
+        "zh": "备孕"
+      }
+    },
+    {
+      "key": "pregnancy",
+      "title": {
+        "en": "Pregnancy",
+        "zh": "孕期"
+      }
+    },
+    {
+      "key": "postpartum",
+      "title": {
+        "en": "Postpartum & Breastfeeding",
+        "zh": "产后与哺乳"
+      }
+    },
+    {
+      "key": "menopause",
+      "title": {
+        "en": "Perimenopause & Menopause",
+        "zh": "围绝经期与绝经"
+      }
+    },
+    {
+      "key": "adolescent",
+      "title": {
+        "en": "Adolescent Health",
+        "zh": "青春期健康"
+      }
+    },
+    {
+      "key": "stress",
+      "title": {
+        "en": "Stress",
+        "zh": "压力"
+      }
+    },
+    {
+      "key": "symptoms",
+      "title": {
+        "en": "Symptoms & Wellness",
+        "zh": "症状与健康"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "key": "sleep.staging",
+      "group": "sleep",
+      "title": {
+        "en": "Sleep Staging & Architecture",
+        "zh": "睡眠分期与结构"
+      }
+    },
+    {
+      "key": "sleep.breathing",
+      "group": "sleep",
+      "title": {
+        "en": "Breathing Rate During Sleep",
+        "zh": "睡眠呼吸率"
+      }
+    },
+    {
+      "key": "heart.resting",
+      "group": "heart",
+      "title": {
+        "en": "Resting Heart Rate",
+        "zh": "静息心率"
+      }
+    },
+    {
+      "key": "heart.hrv",
+      "group": "heart",
+      "title": {
+        "en": "Heart Rate Variability (HRV)",
+        "zh": "心率变异性 (HRV)"
+      }
+    },
+    {
+      "key": "spo2",
+      "group": "spo2",
+      "title": null
+    },
+    {
+      "key": "temp.ovulation",
+      "group": "temp",
+      "title": null
+    },
+    {
+      "key": "activity",
+      "group": "activity",
+      "title": null
+    },
+    {
+      "key": "bmi",
+      "group": "bmi",
+      "title": null
+    },
+    {
+      "key": "menstrual.cycle_length",
+      "group": "menstrual",
+      "title": {
+        "en": "Cycle Length & Ovulation",
+        "zh": "周期长度与排卵"
+      }
+    },
+    {
+      "key": "menstrual.pcos",
+      "group": "menstrual",
+      "title": {
+        "en": "PCOS",
+        "zh": "多囊卵巢综合征 (PCOS)"
+      }
+    },
+    {
+      "key": "nutrition",
+      "group": "nutrition",
+      "title": null
+    },
+    {
+      "key": "preconception",
+      "group": "preconception",
+      "title": null
+    },
+    {
+      "key": "pregnancy",
+      "group": "pregnancy",
+      "title": null
+    },
+    {
+      "key": "postpartum",
+      "group": "postpartum",
+      "title": null
+    },
+    {
+      "key": "menopause",
+      "group": "menopause",
+      "title": null
+    },
+    {
+      "key": "adolescent",
+      "group": "adolescent",
+      "title": null
+    },
+    {
+      "key": "stress",
+      "group": "stress",
+      "title": null
+    },
+    {
+      "key": "symptoms",
+      "group": "symptoms",
+      "title": null
+    }
+  ],
+  "sources": [
+    {
+      "public_id": "aasm-manual-v3-2023",
+      "title": {
+        "en": "The AASM Manual for the Scoring of Sleep and Associated Events, Version 3",
+        "zh": "睡眠及相关事件判读手册（第 3 版）"
+      },
+      "organization": "AASM",
+      "year": "2023",
+      "url": "",
+      "citation": {
+        "en": "American Academy of Sleep Medicine (AASM). The AASM Manual for the Scoring of Sleep and Associated Events, Version 3, 2023.",
+        "zh": "美国睡眠医学学会 (AASM).《睡眠及相关事件判读手册》第 3 版，2023 年。"
+      },
+      "preview": {
+        "en": "AASM manual defining sleep staging and architecture scoring.",
+        "zh": "AASM 睡眠分期判读手册，定义睡眠结构与分期标准。"
+      },
+      "sections": [
+        "sleep.staging"
+      ]
+    },
+    {
+      "public_id": "ohayon-2004-sleep-parameters",
+      "title": {
+        "en": "Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals",
+        "zh": "健康人群从童年到老年的睡眠参数定量 Meta 分析"
+      },
+      "organization": "Sleep",
+      "year": "2004",
+      "url": "https://doi.org/10.1093/sleep/27.7.1255",
+      "citation": {
+        "en": "Ohayon MM, Carskadon MA, Guilleminault C, Vitiello MV. \"Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals.\" Sleep, 2004; 27(7):1255-73.",
+        "zh": "Ohayon MM 等. \"Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals.\"《Sleep》2004; 27(7):1255-73."
+      },
+      "preview": {
+        "en": "Meta-analysis of normative sleep parameters across the lifespan.",
+        "zh": "健康人群从童年到老年的睡眠参数 Meta 分析。"
+      },
+      "sections": [
+        "sleep.staging"
+      ]
+    },
+    {
+      "public_id": "ganong-physiology-26e",
+      "title": {
+        "en": "Ganong's Review of Medical Physiology, 26th ed.",
+        "zh": "Ganong 医学生理学（第 26 版）"
+      },
+      "organization": "McGraw-Hill",
+      "year": "2019",
+      "url": "",
+      "citation": {
+        "en": "Barrett KE, Barman SM, Boitano S, Brooks HL. Ganong's Review of Medical Physiology, 26th ed. McGraw-Hill, 2019.",
+        "zh": "Barrett KE 等.《Ganong 医学生理学》第 26 版，McGraw-Hill，2019 年。"
+      },
+      "preview": {
+        "en": "Medical physiology textbook with basic reference ranges such as adult resting respiratory rate.",
+        "zh": "医学生理学教材，提供成人静息呼吸率等基础生理参考。"
+      },
+      "sections": [
+        "sleep.breathing"
+      ]
+    },
+    {
+      "public_id": "aha-heart-rate-pulse",
+      "title": {
+        "en": "All About Heart Rate (Pulse)",
+        "zh": "关于心率（脉搏）"
+      },
+      "organization": "AHA",
+      "year": "",
+      "url": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse",
+      "citation": {
+        "en": "American Heart Association (AHA). \"All About Heart Rate (Pulse).\"",
+        "zh": "美国心脏协会 (AHA). \"All About Heart Rate (Pulse).\""
+      },
+      "preview": {
+        "en": "AHA overview of heart rate and pulse.",
+        "zh": "美国心脏协会关于静息心率与脉搏的科普说明。"
+      },
+      "sections": [
+        "heart.resting"
+      ]
+    },
+    {
+      "public_id": "esc-naspe-hrv-1996",
+      "title": {
+        "en": "Heart rate variability: standards of measurement, physiological interpretation and clinical use",
+        "zh": "心率变异性：测量标准、生理解释与临床应用"
+      },
+      "organization": "ESC / NASPE",
+      "year": "1996",
+      "url": "https://doi.org/10.1161/01.CIR.93.5.1043",
+      "citation": {
+        "en": "Task Force of the European Society of Cardiology and the North American Society of Pacing and Electrophysiology. \"Heart rate variability: standards of measurement, physiological interpretation and clinical use.\" Circulation, 1996; 93(5):1043-65.",
+        "zh": "欧洲心脏病学会工作组. \"Heart rate variability: standards of measurement, physiological interpretation and clinical use.\"《Circulation》1996; 93(5):1043-65."
+      },
+      "preview": {
+        "en": "International consensus standards for HRV measurement and interpretation.",
+        "zh": "心率变异性测量与解释的国际共识标准。"
+      },
+      "sections": [
+        "heart.hrv"
+      ]
+    },
+    {
+      "public_id": "shaffer-ginsberg-hrv-2017",
+      "title": {
+        "en": "An Overview of Heart Rate Variability Metrics and Norms",
+        "zh": "心率变异性指标与常模概述"
+      },
+      "organization": "Frontiers in Public Health",
+      "year": "2017",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "citation": {
+        "en": "Shaffer F, Ginsberg JP. \"An Overview of Heart Rate Variability Metrics and Norms.\" Frontiers in Public Health, 2017; 5:258.",
+        "zh": "Shaffer F, Ginsberg JP. \"An Overview of Heart Rate Variability Metrics and Norms.\"《Frontiers in Public Health》2017; 5:258."
+      },
+      "preview": {
+        "en": "Review of HRV metrics and population norms.",
+        "zh": "心率变异性指标与人群常模的综述。"
+      },
+      "sections": [
+        "heart.hrv"
+      ]
+    },
+    {
+      "public_id": "who-pulse-oximetry-manual-2011",
+      "title": {
+        "en": "Pulse Oximetry Training Manual",
+        "zh": "脉搏血氧仪培训手册"
+      },
+      "organization": "WHO",
+      "year": "2011",
+      "url": "https://www.who.int/publications/i/item/9789241501132",
+      "citation": {
+        "en": "World Health Organization (WHO). Pulse Oximetry Training Manual, 2011. Normal SpO2 >= 95%.",
+        "zh": "世界卫生组织 (WHO).《脉搏血氧仪培训手册》2011 年。正常 SpO2 >= 95%。"
+      },
+      "preview": {
+        "en": "WHO pulse oximetry training manual with normal SpO2 reference.",
+        "zh": "WHO 脉搏血氧仪培训手册，含正常 SpO2 参考。"
+      },
+      "sections": [
+        "spo2"
+      ]
+    },
+    {
+      "public_id": "acog-pb-208-fertility-awareness-2019",
+      "title": {
+        "en": "Fertility Awareness-Based Methods of Family Planning",
+        "zh": "基于生育意识的家庭计划方法"
+      },
+      "organization": "ACOG",
+      "year": "2019",
+      "url": "",
+      "citation": {
+        "en": "American College of Obstetricians and Gynecologists (ACOG). \"Fertility Awareness-Based Methods of Family Planning.\" Practice Bulletin No. 208, 2019.",
+        "zh": "美国妇产科医师学会 (ACOG). \"Fertility Awareness-Based Methods of Family Planning.\"《Practice Bulletin》No. 208，2019 年。"
+      },
+      "preview": {
+        "en": "ACOG practice bulletin on fertility awareness methods, including basal body temperature and ovulation detection.",
+        "zh": "ACOG 关于生育意识方法的实践公报，涵盖基础体温与排卵识别。"
+      },
+      "sections": [
+        "temp.ovulation"
+      ]
+    },
+    {
+      "public_id": "barron-fehrling-bbt-2005",
+      "title": {
+        "en": "Basal body temperature assessment: is it useful to couples seeking pregnancy?",
+        "zh": "基础体温评估：对备孕夫妇有用吗？"
+      },
+      "organization": "MCN",
+      "year": "2005",
+      "url": "",
+      "citation": {
+        "en": "Barron ML, Fehring RJ. \"Basal body temperature assessment: is it useful to couples seeking pregnancy?\" MCN: The American Journal of Maternal/Child Nursing, 2005; 30(5):290-6.",
+        "zh": "Barron ML, Fehring RJ. \"Basal body temperature assessment: is it useful to couples seeking pregnancy?\"《MCN》2005; 30(5):290-6."
+      },
+      "preview": {
+        "en": "Review of basal body temperature assessment for couples seeking pregnancy.",
+        "zh": "基础体温用于备孕识别的综述。"
+      },
+      "sections": [
+        "temp.ovulation"
+      ]
+    },
+    {
+      "public_id": "who-physical-activity-2020",
+      "title": {
+        "en": "WHO Guidelines on Physical Activity and Sedentary Behaviour",
+        "zh": "身体活动和久坐行为指南"
+      },
+      "organization": "WHO",
+      "year": "2020",
+      "url": "https://www.who.int/publications/i/item/9789240015128",
+      "citation": {
+        "en": "World Health Organization (WHO). WHO Guidelines on Physical Activity and Sedentary Behaviour, 2020. Recommends 150-300 minutes of moderate-intensity aerobic activity per week.",
+        "zh": "世界卫生组织 (WHO).《身体活动和久坐行为指南》2020 年。建议每周进行 150-300 分钟中等强度有氧运动。"
+      },
+      "preview": {
+        "en": "WHO guidelines on physical activity and sedentary behaviour.",
+        "zh": "WHO 身体活动与久坐行为指南。"
+      },
+      "sections": [
+        "activity"
+      ]
+    },
+    {
+      "public_id": "who-obesity-fact-sheet",
+      "title": {
+        "en": "Obesity and overweight - fact sheet",
+        "zh": "肥胖与超重 - 概况介绍"
+      },
+      "organization": "WHO",
+      "year": "",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+      "citation": {
+        "en": "World Health Organization (WHO). \"A healthy lifestyle - WHO recommendations.\" WHO classification: underweight < 18.5, normal 18.5-24.9, overweight 25.0-29.9, obesity >= 30.0.",
+        "zh": "世界卫生组织 (WHO). \"健康生活方式 - WHO 建议.\" WHO 分类标准：偏瘦 < 18.5，正常 18.5-24.9，超重 25.0-29.9，肥胖 >= 30.0。"
+      },
+      "preview": {
+        "en": "WHO fact sheet on obesity and overweight, including BMI categories.",
+        "zh": "WHO 肥胖与超重概况，含 BMI 分类。"
+      },
+      "sections": [
+        "bmi"
+      ]
+    },
+    {
+      "public_id": "who-trs-894-2000",
+      "title": {
+        "en": "Obesity: Preventing and Managing the Global Epidemic (WHO Technical Report Series 894)",
+        "zh": "肥胖：预防和控制全球流行（WHO 技术报告系列 894）"
+      },
+      "organization": "WHO",
+      "year": "2000",
+      "url": "https://www.who.int/publications/i/item/9789241208949",
+      "citation": {
+        "en": "World Health Organization (WHO). Obesity: Preventing and Managing the Global Epidemic. WHO Technical Report Series 894, 2000.",
+        "zh": "世界卫生组织 (WHO).《肥胖：预防和控制全球流行》WHO 技术报告系列 894，2000 年。"
+      },
+      "preview": {
+        "en": "WHO technical report on preventing and managing the obesity epidemic.",
+        "zh": "WHO 肥胖预防与管理技术报告。"
+      },
+      "sections": [
+        "bmi"
+      ]
+    },
+    {
+      "public_id": "who-asia-bmi-lancet-2004",
+      "title": {
+        "en": "Appropriate body-mass index for Asian populations",
+        "zh": "亚洲人群的适宜体重指数"
+      },
+      "organization": "WHO Expert Consultation / The Lancet",
+      "year": "2004",
+      "url": "https://doi.org/10.1016/S0140-6736(03)15268-4",
+      "citation": {
+        "en": "WHO Expert Consultation. \"Appropriate body-mass index for Asian populations and its implications for policy and intervention strategies.\" The Lancet, 2004; 363(9403):157-63.",
+        "zh": "WHO 专家咨询组. \"Appropriate body-mass index for Asian populations and its implications for policy and intervention strategies.\"《The Lancet》2004; 363(9403):157-63."
+      },
+      "preview": {
+        "en": "WHO expert consultation on appropriate BMI for Asian populations.",
+        "zh": "WHO 关于亚洲人群适宜 BMI 的专家咨询。"
+      },
+      "sections": [
+        "bmi"
+      ]
+    },
+    {
+      "public_id": "acog-651-menstrual-cycle-vital-sign",
+      "title": {
+        "en": "Menstruation in Girls and Adolescents: Using the Menstrual Cycle as a Vital Sign",
+        "zh": "少女与青少年月经：将月经周期作为生命体征"
+      },
+      "organization": "ACOG",
+      "year": "2015",
+      "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2015/12/menstruation-in-girls-and-adolescents-using-the-menstrual-cycle-as-a-vital-sign",
+      "citation": {
+        "en": "American College of Obstetricians and Gynecologists (ACOG). \"Menstruation in Girls and Adolescents: Using the Menstrual Cycle as a Vital Sign.\" Committee Opinion No. 651, 2015 (reaffirmed 2020).",
+        "zh": "美国妇产科医师学会 (ACOG). \"Menstruation in Girls and Adolescents: Using the Menstrual Cycle as a Vital Sign.\"《Committee Opinion》No. 651，2015 年（2020 年重申）。"
+      },
+      "preview": {
+        "en": "ACOG committee opinion on using the menstrual cycle as a vital sign.",
+        "zh": "ACOG 关于将月经周期作为生命体征的委员会意见。"
+      },
+      "sections": [
+        "menstrual.cycle_length",
+        "adolescent"
+      ]
+    },
+    {
+      "public_id": "bull-2019-real-world-cycles",
+      "title": {
+        "en": "Real-world menstrual cycle characteristics of more than 600,000 menstrual cycles",
+        "zh": "超过 60 万个月经周期的真实世界特征"
+      },
+      "organization": "npj Digital Medicine",
+      "year": "2019",
+      "url": "https://doi.org/10.1038/s41746-019-0152-7",
+      "citation": {
+        "en": "Bull JR, Rowland SP, Scherwitzl EB, et al. \"Real-world menstrual cycle characteristics of more than 600,000 menstrual cycles.\" npj Digital Medicine, 2019; 2:83.",
+        "zh": "Bull JR 等. \"Real-world menstrual cycle characteristics of more than 600,000 menstrual cycles.\"《npj Digital Medicine》2019; 2:83."
+      },
+      "preview": {
+        "en": "Real-world analysis of more than 600,000 menstrual cycles.",
+        "zh": "超过 60 万个月经周期的真实世界特征分析。"
+      },
+      "sections": [
+        "menstrual.cycle_length"
+      ]
+    },
+    {
+      "public_id": "rotterdam-pcos-2003",
+      "title": {
+        "en": "Revised 2003 consensus on diagnostic criteria and long-term health risks related to PCOS",
+        "zh": "2003 年 PCOS 诊断标准与长期健康风险修订共识"
+      },
+      "organization": "ESHRE / ASRM",
+      "year": "2004",
+      "url": "https://doi.org/10.1016/j.fertnstert.2003.10.004",
+      "citation": {
+        "en": "Rotterdam ESHRE/ASRM-Sponsored PCOS Consensus Workshop Group. \"Revised 2003 consensus on diagnostic criteria and long-term health risks related to polycystic ovary syndrome.\" Fertility and Sterility, 2004; 81(1):19-25.",
+        "zh": "鹿特丹 ESHRE/ASRM PCOS 共识工作组. \"Revised 2003 consensus on diagnostic criteria and long-term health risks related to PCOS.\"《Fertility and Sterility》2004; 81(1):19-25."
+      },
+      "preview": {
+        "en": "2003 consensus on PCOS diagnostic criteria and long-term health risks.",
+        "zh": "PCOS 诊断标准与长期健康风险的 2003 年共识。"
+      },
+      "sections": [
+        "menstrual.pcos"
+      ]
+    },
+    {
+      "public_id": "teede-2023-pcos-guideline",
+      "title": {
+        "en": "2023 International Evidence-based Guideline for the Assessment and Management of PCOS",
+        "zh": "2023 年 PCOS 循证国际指南"
+      },
+      "organization": "Monash / Human Reproduction",
+      "year": "2023",
+      "url": "https://doi.org/10.1093/humrep/dead156",
+      "citation": {
+        "en": "Teede HJ, et al. \"Recommendations from the 2023 international evidence-based guideline for the assessment and management of polycystic ovary syndrome.\" Human Reproduction, 2023; 38(9):1655-79.",
+        "zh": "Teede HJ 等. \"2023 年 PCOS 循证国际指南.\"《Human Reproduction》2023; 38(9):1655-79."
+      },
+      "preview": {
+        "en": "2023 international evidence-based PCOS guideline.",
+        "zh": "2023 年 PCOS 循证国际指南。"
+      },
+      "sections": [
+        "menstrual.pcos"
+      ]
+    },
+    {
+      "public_id": "who-pcos-fact-sheet",
+      "title": {
+        "en": "Polycystic ovary syndrome - fact sheet",
+        "zh": "多囊卵巢综合征 - 概况介绍"
+      },
+      "organization": "WHO",
+      "year": "",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+      "citation": {
+        "en": "World Health Organization (WHO). \"Polycystic ovary syndrome.\"",
+        "zh": "世界卫生组织 (WHO). \"多囊卵巢综合征.\""
+      },
+      "preview": {
+        "en": "WHO fact sheet on polycystic ovary syndrome.",
+        "zh": "WHO 多囊卵巢综合征概况介绍。"
+      },
+      "sections": [
+        "menstrual.pcos"
+      ]
+    },
+    {
+      "public_id": "acog-pcos-faq",
+      "title": {
+        "en": "Polycystic Ovary Syndrome (PCOS) - FAQ",
+        "zh": "多囊卵巢综合征 (PCOS) - 常见问题"
+      },
+      "organization": "ACOG",
+      "year": "",
+      "url": "https://www.acog.org/womens-health/faqs/polycystic-ovary-syndrome-pcos",
+      "citation": {
+        "en": "American College of Obstetricians and Gynecologists (ACOG). \"Polycystic Ovary Syndrome (PCOS).\"",
+        "zh": "美国妇产科医师学会 (ACOG). \"多囊卵巢综合征 (PCOS).\""
+      },
+      "preview": {
+        "en": "ACOG patient FAQ on polycystic ovary syndrome.",
+        "zh": "ACOG 多囊卵巢综合征患者常见问题。"
+      },
+      "sections": [
+        "menstrual.pcos"
+      ]
+    },
+    {
+      "public_id": "who-healthy-diet-fact-sheet",
+      "title": {
+        "en": "Healthy diet - fact sheet",
+        "zh": "健康饮食 - 概况介绍"
+      },
+      "organization": "WHO",
+      "year": "",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+      "citation": {
+        "en": "World Health Organization (WHO). \"Healthy diet.\"",
+        "zh": "世界卫生组织 (WHO). \"健康饮食.\""
+      },
+      "preview": {
+        "en": "WHO fact sheet on healthy diet.",
+        "zh": "WHO 健康饮食概况介绍。"
+      },
+      "sections": [
+        "nutrition"
+      ]
+    },
+    {
+      "public_id": "cdc-folic-acid",
+      "title": {
+        "en": "Folic Acid",
+        "zh": "叶酸"
+      },
+      "organization": "CDC",
+      "year": "",
+      "url": "https://www.cdc.gov/folic-acid/about/index.html",
+      "citation": {
+        "en": "Centers for Disease Control and Prevention (CDC). \"Folic Acid.\"",
+        "zh": "美国疾病控制与预防中心 (CDC). \"叶酸.\""
+      },
+      "preview": {
+        "en": "CDC folic acid information, including preconception supplementation.",
+        "zh": "CDC 叶酸科普，含备孕补充建议。"
+      },
+      "sections": [
+        "nutrition",
+        "preconception"
+      ]
+    },
+    {
+      "public_id": "acog-762-prepregnancy-counseling",
+      "title": {
+        "en": "Prepregnancy Counseling",
+        "zh": "备孕咨询"
+      },
+      "organization": "ACOG",
+      "year": "2019",
+      "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/01/prepregnancy-counseling",
+      "citation": {
+        "en": "American College of Obstetricians and Gynecologists (ACOG). \"Prepregnancy Counseling.\" Committee Opinion No. 762, 2019.",
+        "zh": "美国妇产科医师学会 (ACOG). \"Prepregnancy Counseling.\"《Committee Opinion》No. 762，2019 年。"
+      },
+      "preview": {
+        "en": "ACOG committee opinion on prepregnancy counseling.",
+        "zh": "ACOG 备孕咨询委员会意见。"
+      },
+      "sections": [
+        "preconception"
+      ]
+    },
+    {
+      "public_id": "who-anc-2016",
+      "title": {
+        "en": "WHO Recommendations on Antenatal Care for a Positive Pregnancy Experience",
+        "zh": "孕期照护建议：积极孕育体验"
+      },
+      "organization": "WHO",
+      "year": "2016",
+      "url": "https://www.who.int/publications/i/item/9789241549912",
+      "citation": {
+        "en": "World Health Organization (WHO). WHO Recommendations on Antenatal Care for a Positive Pregnancy Experience, 2016.",
+        "zh": "世界卫生组织 (WHO).《孕期照护建议》2016 年。"
+      },
+      "preview": {
+        "en": "WHO recommendations on antenatal care.",
+        "zh": "WHO 孕期照护建议。"
+      },
+      "sections": [
+        "pregnancy"
+      ]
+    },
+    {
+      "public_id": "acog-804-pregnancy-exercise",
+      "title": {
+        "en": "Physical Activity and Exercise During Pregnancy and the Postpartum Period",
+        "zh": "孕期与产后身体活动"
+      },
+      "organization": "ACOG",
+      "year": "2020",
+      "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2020/04/physical-activity-and-exercise-during-pregnancy-and-the-postpartum-period",
+      "citation": {
+        "en": "American College of Obstetricians and Gynecologists (ACOG). \"Physical Activity and Exercise During Pregnancy and the Postpartum Period.\" Committee Opinion No. 804, 2020.",
+        "zh": "美国妇产科医师学会 (ACOG). \"Physical Activity and Exercise During Pregnancy and the Postpartum Period.\"《Committee Opinion》No. 804，2020 年。"
+      },
+      "preview": {
+        "en": "ACOG committee opinion on physical activity during pregnancy and postpartum.",
+        "zh": "ACOG 孕期与产后身体活动委员会意见。"
+      },
+      "sections": [
+        "pregnancy"
+      ]
+    },
+    {
+      "public_id": "acog-736-postpartum-care",
+      "title": {
+        "en": "Optimizing Postpartum Care",
+        "zh": "优化产后照护"
+      },
+      "organization": "ACOG",
+      "year": "2018",
+      "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2018/05/optimizing-postpartum-care",
+      "citation": {
+        "en": "American College of Obstetricians and Gynecologists (ACOG). \"Optimizing Postpartum Care.\" Committee Opinion No. 736, 2018.",
+        "zh": "美国妇产科医师学会 (ACOG). \"Optimizing Postpartum Care.\"《Committee Opinion》No. 736，2018 年。"
+      },
+      "preview": {
+        "en": "ACOG committee opinion on optimizing postpartum care.",
+        "zh": "ACOG 优化产后照护委员会意见。"
+      },
+      "sections": [
+        "postpartum"
+      ]
+    },
+    {
+      "public_id": "who-breastfeeding",
+      "title": {
+        "en": "Breastfeeding",
+        "zh": "母乳喂养"
+      },
+      "organization": "WHO",
+      "year": "",
+      "url": "https://www.who.int/health-topics/breastfeeding",
+      "citation": {
+        "en": "World Health Organization (WHO). \"Breastfeeding.\"",
+        "zh": "世界卫生组织 (WHO). \"母乳喂养.\""
+      },
+      "preview": {
+        "en": "WHO breastfeeding topic page.",
+        "zh": "WHO 母乳喂养专题。"
+      },
+      "sections": [
+        "postpartum"
+      ]
+    },
+    {
+      "public_id": "who-menopause-fact-sheet",
+      "title": {
+        "en": "Menopause - fact sheet",
+        "zh": "绝经 - 概况介绍"
+      },
+      "organization": "WHO",
+      "year": "",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/menopause",
+      "citation": {
+        "en": "World Health Organization (WHO). \"Menopause.\"",
+        "zh": "世界卫生组织 (WHO). \"绝经.\""
+      },
+      "preview": {
+        "en": "WHO fact sheet on menopause.",
+        "zh": "WHO 绝经概况介绍。"
+      },
+      "sections": [
+        "menopause"
+      ]
+    },
+    {
+      "public_id": "who-osteoporosis-fact-sheet",
+      "title": {
+        "en": "Osteoporosis - fact sheet",
+        "zh": "骨质疏松 - 概况介绍"
+      },
+      "organization": "WHO",
+      "year": "",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/osteoporosis",
+      "citation": {
+        "en": "World Health Organization (WHO). \"Osteoporosis.\"",
+        "zh": "世界卫生组织 (WHO). \"骨质疏松.\""
+      },
+      "preview": {
+        "en": "WHO fact sheet on osteoporosis.",
+        "zh": "WHO 骨质疏松概况介绍。"
+      },
+      "sections": [
+        "menopause"
+      ]
+    },
+    {
+      "public_id": "who-adolescent-health",
+      "title": {
+        "en": "Adolescent health",
+        "zh": "青少年健康"
+      },
+      "organization": "WHO",
+      "year": "",
+      "url": "https://www.who.int/health-topics/adolescent-health",
+      "citation": {
+        "en": "World Health Organization (WHO). \"Adolescent health.\"",
+        "zh": "世界卫生组织 (WHO). \"青少年健康.\""
+      },
+      "preview": {
+        "en": "WHO adolescent health topic page.",
+        "zh": "WHO 青少年健康专题。"
+      },
+      "sections": [
+        "adolescent"
+      ]
+    },
+    {
+      "public_id": "kim-2018-stress-hrv",
+      "title": {
+        "en": "Stress and Heart Rate Variability: A Meta-Analysis and Review of the Literature",
+        "zh": "压力与心率变异性：Meta 分析与文献综述"
+      },
+      "organization": "Psychiatry Investigation",
+      "year": "2018",
+      "url": "https://doi.org/10.30773/pi.2017.08.17",
+      "citation": {
+        "en": "Kim HG, Cheon EJ, Bai DS, Lee YH, Koo BH. \"Stress and Heart Rate Variability: A Meta-Analysis and Review of the Literature.\" Psychiatry Investigation, 2018; 15(3):235-45.",
+        "zh": "Kim HG 等. \"Stress and Heart Rate Variability: A Meta-Analysis and Review of the Literature.\"《Psychiatry Investigation》2018; 15(3):235-45."
+      },
+      "preview": {
+        "en": "Meta-analysis and review of stress and heart rate variability.",
+        "zh": "压力与心率变异性的 Meta 分析综述。"
+      },
+      "sections": [
+        "stress"
+      ]
+    },
+    {
+      "public_id": "thayer-2012-hrv-neuroimaging",
+      "title": {
+        "en": "A meta-analysis of heart rate variability and neuroimaging studies",
+        "zh": "心率变异性与神经影像研究的 Meta 分析"
+      },
+      "organization": "Neuroscience & Biobehavioral Reviews",
+      "year": "2012",
+      "url": "https://doi.org/10.1016/j.neubiorev.2011.11.009",
+      "citation": {
+        "en": "Thayer JF, Ahs F, Fredrikson M, Sollers JJ, Wager TD. \"A meta-analysis of heart rate variability and neuroimaging studies: implications for heart rate variability as a marker of stress and health.\" Neuroscience & Biobehavioral Reviews, 2012; 36(2):747-56.",
+        "zh": "Thayer JF 等. \"A meta-analysis of heart rate variability and neuroimaging studies.\"《Neuroscience & Biobehavioral Reviews》2012; 36(2):747-56."
+      },
+      "preview": {
+        "en": "Meta-analysis of HRV and neuroimaging studies.",
+        "zh": "心率变异性与神经影像研究的 Meta 分析。"
+      },
+      "sections": [
+        "stress"
+      ]
+    },
+    {
+      "public_id": "direkvand-2014-pms-meta",
+      "title": {
+        "en": "Epidemiology of Premenstrual Syndrome (PMS) - A Systematic Review and Meta-Analysis",
+        "zh": "经前期综合征 (PMS) 流行病学 - 系统综述与 Meta 分析"
+      },
+      "organization": "JCDR",
+      "year": "2014",
+      "url": "https://doi.org/10.7860/JCDR/2014/8024.4021",
+      "citation": {
+        "en": "Direkvand-Moghadam A, Sayehmiri K, Delpisheh A, Satar K. \"Epidemiology of Premenstrual Syndrome (PMS) - A Systematic Review and Meta-Analysis Study.\" Journal of Clinical and Diagnostic Research, 2014; 8(2):106-9.",
+        "zh": "Direkvand-Moghadam A 等. \"Epidemiology of Premenstrual Syndrome (PMS) - A Systematic Review.\"《JCDR》2014; 8(2):106-9."
+      },
+      "preview": {
+        "en": "Systematic review and meta-analysis of PMS epidemiology.",
+        "zh": "经前期综合征流行病学的系统综述与 Meta 分析。"
+      },
+      "sections": [
+        "symptoms"
+      ]
+    },
+    {
+      "public_id": "armour-2019-dysmenorrhea",
+      "title": {
+        "en": "The Prevalence and Academic Impact of Dysmenorrhea in 21,573 Young Women",
+        "zh": "21,573 名年轻女性痛经的患病率与学业影响"
+      },
+      "organization": "Journal of Women's Health",
+      "year": "2019",
+      "url": "https://doi.org/10.1089/jwh.2018.7615",
+      "citation": {
+        "en": "Armour M, et al. \"The Prevalence and Academic Impact of Dysmenorrhea in 21,573 Young Women: A Systematic Review and Meta-Analysis.\" Journal of Women's Health, 2019; 28(8):1161-71.",
+        "zh": "Armour M 等. \"The Prevalence and Academic Impact of Dysmenorrhea in 21,573 Young Women.\"《Journal of Women's Health》2019; 28(8):1161-71."
+      },
+      "preview": {
+        "en": "Meta-analysis of dysmenorrhea prevalence and academic impact in young women.",
+        "zh": "年轻女性痛经患病率与学业影响的 Meta 分析。"
+      },
+      "sections": [
+        "symptoms"
+      ]
+    }
+  ]
+}
