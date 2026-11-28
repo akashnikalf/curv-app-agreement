@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "registry_version": "2026.11.0",
-  "generated_at": "2026-11-28T21:47:17+00:00",
+  "generated_at": "2026-11-28T22:11:12+00:00",
   "last_updated": "2026-11-29",
   "groups": [
     {
@@ -172,6 +172,14 @@
       }
     },
     {
+      "key": "menstrual.dysmenorrhea",
+      "group": "menstrual",
+      "title": {
+        "en": "Dysmenorrhea / Pain",
+        "zh": "痛经与疼痛"
+      }
+    },
+    {
       "key": "menstrual.pcos",
       "group": "menstrual",
       "title": {
@@ -258,6 +266,27 @@
       "preview": {
         "en": "Meta-analysis of normative sleep parameters across the lifespan.",
         "zh": "健康人群从童年到老年的睡眠参数 Meta 分析。"
+      },
+      "sections": [
+        "sleep.staging"
+      ]
+    },
+    {
+      "public_id": "nsf-2015-sleep-duration",
+      "title": {
+        "en": "National Sleep Foundation's sleep time duration recommendations",
+        "zh": "美国国家睡眠基金会睡眠时长建议"
+      },
+      "organization": "National Sleep Foundation",
+      "year": "2015",
+      "url": "https://doi.org/10.1016/j.sleh.2014.12.010",
+      "citation": {
+        "en": "Hirshkowitz M, et al. \"National Sleep Foundation's sleep time duration recommendations: methodology and results summary.\" Sleep Health, 2015; 1(1):40-43.",
+        "zh": "Hirshkowitz M 等. \"National Sleep Foundation's sleep time duration recommendations: methodology and results summary.\"《Sleep Health》2015; 1(1):40-43."
+      },
+      "preview": {
+        "en": "National Sleep Foundation sleep duration recommendations for adults.",
+        "zh": "美国国家睡眠基金会成人睡眠时长建议。"
       },
       "sections": [
         "sleep.staging"
@@ -411,6 +440,27 @@
       ]
     },
     {
+      "public_id": "baker-2020-temperature-regulation",
+      "title": {
+        "en": "Temperature regulation in women: effects of the menstrual cycle",
+        "zh": "女性体温调节：月经周期的影响"
+      },
+      "organization": "Temperature (Austin)",
+      "year": "2020",
+      "url": "",
+      "citation": {
+        "en": "Baker FC, Siboza F, Fuller A. \"Temperature regulation in women: effects of the menstrual cycle.\" Temperature (Austin), 2020; 7(3):226-262.",
+        "zh": "Baker FC, Siboza F, Fuller A. \"Temperature regulation in women: effects of the menstrual cycle.\"《Temperature (Austin)》2020; 7(3):226-262."
+      },
+      "preview": {
+        "en": "Review of menstrual cycle temperature regulation; luteal core temperature is higher than mid-follicular.",
+        "zh": "月经周期体温调节综述：黄体期核心体温高于中卵泡期。"
+      },
+      "sections": [
+        "temp.ovulation"
+      ]
+    },
+    {
       "public_id": "who-physical-activity-2020",
       "title": {
         "en": "WHO Guidelines on Physical Activity and Sedentary Behaviour",
@@ -514,6 +564,27 @@
       "sections": [
         "menstrual.cycle_length",
         "adolescent"
+      ]
+    },
+    {
+      "public_id": "acog-dysmenorrhea-faq",
+      "title": {
+        "en": "Dysmenorrhea: Painful Periods",
+        "zh": "痛经：经期疼痛"
+      },
+      "organization": "ACOG",
+      "year": "",
+      "url": "https://www.acog.org/womens-health/faqs/dysmenorrhea-painful-periods",
+      "citation": {
+        "en": "American College of Obstetricians and Gynecologists (ACOG). \"Dysmenorrhea: Painful Periods.\" Patient FAQ, accessed 2026-11-29.",
+        "zh": "美国妇产科医师学会 (ACOG). \"Dysmenorrhea: Painful Periods.\" 患者常见问题，访问于 2026-11-29。"
+      },
+      "preview": {
+        "en": "ACOG patient FAQ on painful periods: menstrual prostaglandins and uterine contractions.",
+        "zh": "ACOG 痛经患者科普：经期前列腺素升高与子宫收缩、疼痛相关。"
+      },
+      "sections": [
+        "menstrual.dysmenorrhea"
       ]
     },
     {
