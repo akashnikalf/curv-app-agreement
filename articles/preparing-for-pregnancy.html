@@ -1,0 +1,216 @@
+<!doctype html><html lang="zh" data-lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>备孕：时机、信号与准备 · Trying to Conceive</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap">
+<script>
+(function(){
+  var p=null;try{p=new URLSearchParams(location.search).get('lang')}catch(e){}
+  var s=null;try{s=localStorage.getItem('curv-lang')}catch(e){}
+  var nav=(navigator.language||'').toLowerCase().indexOf('zh')===0?'zh':'en';
+  var l=p||s||nav;
+  document.documentElement.setAttribute('data-lang', l==='en'?'en':'zh');
+  window.curvSetLang=function(l){document.documentElement.setAttribute('data-lang',l);try{localStorage.setItem('curv-lang',l)}catch(e){}};
+})();
+</script>
+<style>
+/* 版式沿用 postpartum-first-six-weeks.html：单栏 680px 阅读列，plum + sage，红色只留给安全信息 */
+:root{
+  --bg:#FBF7F8; --surface:#FFFFFF; --ink:#2B1A24; --muted:#6E5A66; --line:#EADDE3;
+  --plum:#6B2350; --plum-soft:#F3E4EC; --sage:#3F7A63; --sage-soft:#E3F1EA;
+  --urgent:#B3261E; --urgent-soft:#FBE9E7; --amber:#8A5A00; --amber-soft:#FFF2D6;
+  --display:"Bricolage Grotesque", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --body:"Nunito Sans", "Segoe UI", system-ui, -apple-system, "PingFang SC", sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#1A1217; --surface:#241A20; --ink:#F4EAF0; --muted:#BDA9B5; --line:#3A2B34;
+  --plum:#E7A6CB; --plum-soft:#3A2232; --sage:#8FD1B4; --sage-soft:#1F3229;
+  --urgent:#FF8A80; --urgent-soft:#3A1A19; --amber:#F2C46B; --amber-soft:#3A2E14; color-scheme:dark}}
+
+html[data-lang="zh"] .en{display:none !important}
+html[data-lang="en"] .zh{display:none !important}
+
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.7;margin:0;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:0 48px}
+.wrap{max-width:680px;margin:0 auto}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;line-height:1.18;margin:0}
+h1{font-size:clamp(1.9rem, 6.5vw, 2.8rem);font-weight:800;letter-spacing:-.02em}
+h2{font-size:1.5rem;font-weight:700;letter-spacing:-.01em}
+h3{font-size:1.05rem;font-weight:700}
+p{margin:0}
+a{color:var(--plum)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--plum);outline-offset:3px;border-radius:6px}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--plum)}
+
+.progress{position:fixed;top:0;left:0;right:0;height:4px;z-index:20;padding-top:env(safe-area-inset-top,0px);pointer-events:none}
+.progress span{display:block;height:4px;width:0;background:var(--plum);transition:width .1s linear}
+
+.lang-toggle{display:inline-flex;gap:0;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--surface)}
+.lang-toggle button{font:inherit;font-size:.8rem;font-weight:700;border:0;background:transparent;color:var(--muted);padding:5px 14px;cursor:pointer}
+html[data-lang="zh"] .lang-toggle button[data-l="zh"],
+html[data-lang="en"] .lang-toggle button[data-l="en"]{background:var(--plum);color:var(--bg)}
+
+.hero{display:grid;gap:18px;padding-block:28px 8px}
+.hero-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.hero-art{width:100%;aspect-ratio:16/9;border-radius:28px;background:var(--plum-soft);overflow:hidden}
+.hero-art svg{width:100%;height:100%;display:block}
+.dek{font-size:1.14rem;color:var(--muted)}
+.meta{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:.9rem;color:var(--muted)}
+.avatar{width:36px;height:36px;border-radius:50%;background:var(--plum);color:var(--bg);display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:.8rem}
+.byline{display:flex;gap:10px;align-items:center}
+.byline strong{color:var(--ink)}
+
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-block:20px 6px;padding:0;list-style:none}
+.toc a{display:inline-block;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.88rem;font-weight:600}
+.toc a:hover{border-color:var(--plum);color:var(--plum)}
+
+section{display:grid;gap:14px;padding-block:30px;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+.lead{font-size:1.06rem}
+ul.clean{margin:0;padding-left:1.2em;display:grid;gap:8px}
+ul.clean li::marker{color:var(--plum)}
+
+.tip{background:var(--sage-soft);border-radius:18px;padding:14px 16px;display:grid;gap:4px}
+.tip b{color:var(--sage);font-family:var(--display)}
+.watch{background:var(--amber-soft);border-radius:18px;padding:14px 16px;display:grid;gap:4px}
+.watch b{color:var(--amber);font-family:var(--display)}
+.small{font-size:.86rem;color:var(--muted)}
+
+.author{display:flex;gap:14px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:16px}
+.author .avatar{width:48px;height:48px;font-size:.95rem;flex:none}
+.sources{font-size:.85rem;color:var(--muted)}
+.sources ol{margin:6px 0 0;padding-left:1.3em;display:grid;gap:4px}
+sup a{text-decoration:none;font-size:.7em;font-weight:700}
+.backlink{display:inline-block;margin-top:8px;font-size:.9rem;font-weight:700;text-decoration:none}
+
+@media (prefers-reduced-motion: reduce){.progress span{transition:none}}
+</style>
+</head><body>
+
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+
+<main class="wrap">
+
+<header class="hero">
+  <div class="hero-top">
+    <p class="eyebrow"><span class="zh">备孕 · TTC · 6 分钟阅读</span><span class="en">Trying to conceive · 6 min read</span></p>
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button type="button" data-l="zh" onclick="curvSetLang('zh')">中文</button>
+      <button type="button" data-l="en" onclick="curvSetLang('en')">EN</button>
+    </div>
+  </div>
+  <div class="hero-art" role="img" aria-label="Abstract illustration of a rising temperature curve inside soft rings, representing cycle signals">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice">
+      <rect width="640" height="360" fill="var(--plum-soft)"/>
+      <circle cx="480" cy="120" r="150" fill="none" stroke="var(--plum)" stroke-opacity=".10" stroke-width="26"/>
+      <circle cx="480" cy="120" r="100" fill="none" stroke="var(--plum)" stroke-opacity=".14" stroke-width="16"/>
+      <path d="M40 250 L120 252 L180 248 L240 253 L300 247 L330 210 L400 205 L470 209 L540 203 L600 207" fill="none" stroke="var(--plum)" stroke-opacity=".6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="315" cy="228" r="10" fill="var(--sage)" fill-opacity=".8"/>
+      <rect x="0" y="286" width="640" height="74" fill="var(--sage)" fill-opacity=".22"/>
+      <path d="M0 300 C120 276 240 320 360 294 C470 270 560 312 640 290 L640 360 L0 360 Z" fill="var(--sage)" fill-opacity=".28"/>
+      <g fill="var(--plum)" fill-opacity=".3">
+        <circle cx="92" cy="80" r="5"/><circle cx="160" cy="130" r="3"/><circle cx="250" cy="70" r="4"/>
+      </g>
+    </svg>
+  </div>
+  <h1><span class="zh">备孕：时机、信号与准备</span><span class="en">Trying to conceive: timing, signals and preparation</span></h1>
+  <p class="dek"><span class="zh">受孕窗口怎么找、体温和试纸怎么配合、哪些准备真的有证据支持，以及什么时候该让专业检查替你省时间。</span><span class="en">How to find your fertile window, how temperature and test strips work together, which preparations the evidence actually supports — and when to let professional tests save you time.</span></p>
+  <div class="meta">
+    <div class="byline"><div class="avatar" aria-hidden="true">C</div><div><strong><span class="zh">CURV 医学内容团队</span><span class="en">CURV Health Content Team</span></strong><br><span class="zh">整理自公开循证指南 · 更新于 2026-11-30</span><span class="en">Curated from public evidence-based guidelines · Updated 30 Nov 2026</span></div></div>
+  </div>
+  <ul class="toc" aria-label="In this guide">
+    <li><a href="#timing"><span class="zh">同房时机</span><span class="en">Timing</span></a></li>
+    <li><a href="#bbt"><span class="zh">基础体温</span><span class="en">BBT</span></a></li>
+    <li><a href="#lh"><span class="zh">排卵试纸</span><span class="en">LH strips</span></a></li>
+    <li><a href="#nutrition"><span class="zh">叶酸与营养</span><span class="en">Folic acid</span></a></li>
+    <li><a href="#lifestyle"><span class="zh">生活方式</span><span class="en">Lifestyle</span></a></li>
+    <li><a href="#doctor"><span class="zh">什么时候看医生</span><span class="en">Seeing a doctor</span></a></li>
+  </ul>
+</header>
+
+<section>
+  <p class="lead"><span class="zh">备孕不需要把生活变成一张考卷。真正有用的事情其实不多：找准窗口、看懂自己的周期信号、提前三个月做几项有证据的准备。这篇指南把它们讲清楚。</span><span class="en">Trying to conceive doesn't need to turn your life into an exam. The genuinely useful things are few: find your window, read your own cycle signals, and start a handful of evidence-backed preparations three months ahead. This guide walks through them.</span></p>
+</section>
+
+<section id="timing" aria-labelledby="ti-h">
+  <p class="eyebrow"><span class="zh">受孕窗口</span><span class="en">The fertile window</span></p>
+  <h2 id="ti-h"><span class="zh">找准同房时机</span><span class="en">Timing intercourse</span></h2>
+  <p><span class="zh">受孕几率最高的时间是排卵前 2–3 天到排卵当天。精子在体内可存活约 5 天，而卵子排出后只有约 24 小时——所以"提前守候"比"追着排卵"更有效。</span><span class="en">Conception odds peak from 2–3 days before ovulation through ovulation day. Sperm survive about 5 days inside the body while an egg lasts roughly 24 hours — so getting ahead of ovulation works better than chasing it.</span></p>
+  <p><span class="zh">窗口期内隔天同房一次即可，证据上和每天一次的受孕率相当，也更可持续。</span><span class="en">Every other day during the window is enough: evidence shows conception rates comparable to daily, and it's more sustainable.</span></p>
+  <div class="tip"><b><span class="zh">别变成任务</span><span class="en">Not a chore</span></b><span><span class="zh">不必把同房变成打卡：长期压力本身会干扰排卵节律。</span><span class="en">Don't turn it into a checklist item — chronic stress itself can disrupt ovulation rhythm.</span></span></div>
+</section>
+
+<section id="bbt" aria-labelledby="bb-h">
+  <p class="eyebrow"><span class="zh">确认信号</span><span class="en">The confirming signal</span></p>
+  <h2 id="bb-h"><span class="zh">基础体温怎么用</span><span class="en">Using basal body temperature</span></h2>
+  <p><span class="zh">基础体温（BBT）在排卵后会升高约 0.3–0.5°C，并维持到下次经期。关键是"晨起未活动时"测量：每天固定时间、起床前、同一支体温计。</span><span class="en">Basal body temperature (BBT) rises about 0.3–0.5°C after ovulation and stays up until your next period. The key is measuring on waking, before any activity: same time daily, before getting up, same thermometer.</span></p>
+  <div class="watch"><b><span class="zh">它是"确认"，不是"预告"</span><span class="en">It confirms — it doesn't forecast</span></b><span><span class="zh">BBT 升高说明排卵已经发生。用它回看自己是否排卵、排卵大概在周期第几天，比用它掐当月时机更有价值。</span><span class="en">A BBT rise means ovulation already happened. It's most valuable for looking back at whether and roughly when you ovulate — not for catching this month's window.</span></span></div>
+  <p class="small"><span class="zh">连续记录 2–3 个周期，你会看到自己的体温模式。CURV 戒指的夜间体温趋势可以作为参考。</span><span class="en">Track 2–3 cycles in a row and your temperature pattern will emerge. Your CURV ring's overnight temperature trend can help here.</span></p>
+</section>
+
+<section id="lh" aria-labelledby="lh-h">
+  <p class="eyebrow"><span class="zh">预告信号</span><span class="en">The forecasting signal</span></p>
+  <h2 id="lh-h"><span class="zh">排卵试纸（LH）</span><span class="en">Ovulation test strips (LH)</span></h2>
+  <p><span class="zh">LH 试纸检测尿液中的黄体生成素峰值，转阳后通常 24–36 小时内排卵——这是最接近"预告"的家用信号。</span><span class="en">LH strips detect the luteinizing hormone surge in urine; ovulation usually follows within 24–36 hours of a positive — the closest thing to a home-use forecast.</span></p>
+  <p><span class="zh">从预计排卵日前 3–4 天开始每天固定时间测，转阳当天和次日是时机最好的两天。</span><span class="en">Start testing at the same time daily from 3–4 days before your predicted ovulation. The day of the positive and the day after are your two best days.</span></p>
+  <div class="tip"><b><span class="zh">LH 预告，BBT 确认</span><span class="en">LH forecasts, BBT confirms</span></b><span><span class="zh">两者配合使用效果最好：对上了，你对自己周期的把握会大大提高。</span><span class="en">They pair best together: when the two line up, your grip on your own cycle improves dramatically.</span></span></div>
+</section>
+
+<section id="nutrition" aria-labelledby="nu-h">
+  <p class="eyebrow"><span class="zh">营养准备</span><span class="en">Nutrition</span></p>
+  <h2 id="nu-h"><span class="zh">叶酸与营养</span><span class="en">Folic acid and nutrition</span></h2>
+  <p><span class="zh">叶酸是备孕期最常被提到的补充剂：公共卫生指南普遍推荐从备孕期就开始补充，以降低胎儿神经管缺陷的风险<sup><a href="#s2">2</a></sup>——具体剂量和开始时间请遵医嘱。</span><span class="en">Folic acid is the supplement most often mentioned for conception: public health guidelines widely recommend starting it when trying to conceive, to reduce the risk of neural tube defects<sup><a href="#s2">2</a></sup> — ask your doctor about the right dose and timing for you.</span></p>
+  <p><span class="zh">其余营养以均衡饮食为主：足量蛋白质、全谷物、深色蔬菜。维生素 D 水平可以在孕前检查时顺带了解<sup><a href="#s1">1</a></sup>。</span><span class="en">Beyond that, lean on a balanced diet: enough protein, whole grains, dark vegetables. Vitamin D is worth checking alongside your pre-conception workup<sup><a href="#s1">1</a></sup>.</span></p>
+  <div class="tip"><b><span class="zh">不用囤补充剂</span><span class="en">No need to stockpile</span></b><span><span class="zh">有具体指征再补、遵医嘱。</span><span class="en">Add other supplements only with a specific indication and your doctor's guidance.</span></span></div>
+</section>
+
+<section id="lifestyle" aria-labelledby="li-h">
+  <p class="eyebrow"><span class="zh">提前 90 天</span><span class="en">90 days ahead</span></p>
+  <h2 id="li-h"><span class="zh">生活方式准备</span><span class="en">Lifestyle preparation</span></h2>
+  <p><span class="zh">卵子从募集到排出约需 90 天——所以生活方式的调整，最好从备孕前 3 个月开始算。</span><span class="en">An egg takes about 90 days from recruitment to release — so lifestyle changes count best when started 3 months before trying.</span></p>
+  <ul class="clean">
+    <li><span class="zh">双方都戒烟<sup><a href="#s1">1</a></sup></span><span class="en">Both partners quit smoking<sup><a href="#s1">1</a></sup></span></li>
+    <li><span class="zh">酒精尽量归零<sup><a href="#s1">1</a></sup></span><span class="en">Alcohol as close to zero as possible<sup><a href="#s1">1</a></sup></span></li>
+    <li><span class="zh">咖啡因控制在每天 200mg 以内（约一杯中杯咖啡）</span><span class="en">Caffeine under 200mg a day (about one medium coffee)</span></li>
+    <li><span class="zh">保持规律睡眠与适度运动</span><span class="en">Regular sleep and moderate exercise</span></li>
+  </ul>
+  <div class="watch"><b><span class="zh">体重不是越低越好</span><span class="en">Lower weight isn't better</span></b><span><span class="zh">过低和过高都会干扰排卵，稳定在自己的健康区间比追求某个数字更重要<sup><a href="#s1">1</a></sup>。</span><span class="en">Both too low and too high disrupt ovulation. Staying stable in your own healthy range matters more than hitting a number<sup><a href="#s1">1</a></sup>.</span></span></div>
+</section>
+
+<section id="doctor" aria-labelledby="dr-h">
+  <p class="eyebrow"><span class="zh">专业支持</span><span class="en">Professional support</span></p>
+  <h2 id="dr-h"><span class="zh">什么时候该看医生</span><span class="en">When to see a doctor</span></h2>
+  <p><span class="zh">一般建议：35 岁以下规律尝试 12 个月未孕、35 岁及以上尝试 6 个月未孕，就值得去生殖科做评估——这不是"出问题了"，而是让专业检查替你省时间<sup><a href="#s1">1</a></sup>。</span><span class="en">General guidance: under 35 and trying regularly for 12 months without conceiving, or 35+ for 6 months — that's when a fertility evaluation is worth it. It's not a sign something is wrong; it's letting professional tests save you time<sup><a href="#s1">1</a></sup>.</span></p>
+  <ul class="clean">
+    <li><span class="zh"><b>可以更早就诊的情况：</b>周期长期不规律、痛经加重，或既往盆腔手术史<sup><a href="#s3">3</a></sup></span><span class="en"><b>Go earlier if:</b> cycles are persistently irregular, period pain is worsening, or you've had pelvic surgery<sup><a href="#s3">3</a></sup></span></li>
+    <li><span class="zh"><b>别忘了男方：</b>精液分析简单、无创，备孕评估应该双方一起做</span><span class="en"><b>Don't forget the partner:</b> semen analysis is simple and non-invasive — fertility workups should involve both of you</span></li>
+  </ul>
+</section>
+
+<section aria-label="About and sources">
+  <div class="author">
+    <div class="avatar" aria-hidden="true">C</div>
+    <div><strong><span class="zh">CURV 医学内容团队整理</span><span class="en">Curated by the CURV Health Content Team</span></strong><br><span class="small"><span class="zh">内容整理自下列公开循证指南，更新于 2026 年 11 月 30 日。</span><span class="en">Curated from the public evidence-based guidelines below. Last updated 30 November 2026.</span></span></div>
+  </div>
+  <div class="sources">
+    <b><span class="zh">来源</span><span class="en">Sources</span></b>
+    <ol>
+      <li id="s1">ACOG Committee Opinion 762. Prepregnancy Counseling. <a href="https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/01/prepregnancy-counseling" target="_blank" rel="noopener">acog.org</a></li>
+      <li id="s2">CDC (Centers for Disease Control and Prevention). About Folic Acid. <a href="https://www.cdc.gov/folic-acid/about/index.html" target="_blank" rel="noopener">cdc.gov</a></li>
+      <li id="s3">ACOG Committee Opinion 651. Menstruation in Girls and Adolescents: Using the Menstrual Cycle as a Vital Sign. <a href="https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2015/12/menstruation-in-girls-and-adolescents-using-the-menstrual-cycle-as-a-vital-sign" target="_blank" rel="noopener">acog.org</a></li>
+    </ol>
+    <p style="margin-top:10px"><span class="zh">本文为一般性科普信息，不构成医疗诊断、评估或治疗建议，也不能替代你的医生给出的个体化意见。</span><span class="en">This article is general information. It does not constitute medical diagnosis, assessment or treatment advice, and does not replace individual advice from your own doctor.</span></p>
+    <a class="backlink" href="./index.html"><span class="zh">← 返回全部科普</span><span class="en">← All guides</span></a>
+  </div>
+</section>
+
+</main>
+
+<script>
+(function(){
+  var bar=document.getElementById('bar');
+  function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}
+  window.addEventListener('scroll',upd,{passive:true});upd();
+})();
+</script>
+</body></html>
