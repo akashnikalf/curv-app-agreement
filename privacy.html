@@ -31,7 +31,7 @@ b{font-weight:600}
 <body>
 
 <h1 id="page-title">CURV Privacy Policy</h1>
-<p class="meta" id="page-meta">Last updated: 2026-11-09 · Effective: 2026-11-09</p>
+<p class="meta" id="page-meta">Last updated: 2026-12-05 · Effective: 2026-12-05</p>
 
 <div class="lang-switch">
   <button id="btn-en" onclick="switchLang('en')">English</button>
@@ -64,8 +64,8 @@ b{font-weight:600}
 </tr>
 <tr>
   <td><b>User-Generated Content</b></td>
-  <td>Symptom notes, voice logs (transcribed on-device or server), meal photos, hormone report photos</td>
-  <td>Symptom tracking, dietary analysis, health record</td>
+  <td>Symptom notes, AI chat messages, voice logs (transcribed on-device or server), meal photos, hormone/lab report photos</td>
+  <td>Symptom tracking, AI Q&amp;A, dietary analysis, health record</td>
   <td>Explicit consent (Art. 9(2)(a))</td>
 </tr>
 <tr>
@@ -82,6 +82,8 @@ b{font-weight:600}
 </tr>
 </table>
 
+<p><b>How We Collect Data:</b> (1) <b>Directly from you</b> when you register an account, complete your profile, log cycle/symptom entries, type AI chat questions, record voice logs, or upload meal/lab photos; (2) <b>From connected devices or services</b> via Bluetooth when you pair and wear the CURV Smart Ring, or from Apple HealthKit if you explicitly authorize Apple Health access; and (3) <b>Automatically</b> when you use the App (device/OS metadata, basic interaction events, and crash diagnostics).</p>
+
 <p><b>Purchases:</b> The current version of the App does not offer in-app purchases or subscriptions, and we do not collect purchase or subscription data.</p>
 
 <p><b>Sensitive/Special Category Data:</b> Health &amp; fitness data and user-generated health content are classified as special category data under GDPR Art. 9. We process this data only with your explicit consent, which you grant when you first use health-related features. You may withdraw consent at any time (see Section 8).</p>
@@ -89,6 +91,7 @@ b{font-weight:600}
 <h2>3. How We Use Your Data</h2>
 <ul>
   <li><b>Provide core features:</b> cycle prediction, sleep and stress analysis, symptom insights, personalized suggestions, health experiments, and ring data synchronization.</li>
+  <li><b>Provide optional AI-powered features (with your separate permission):</b> send de-identified health trend summaries, logged symptoms/notes, AI chat messages, voice recordings, or submitted meal/lab photos to our named third-party AI processors (DeepSeek and Alibaba Cloud Model Studio / DashScope) solely to generate insights, answer questions, transcribe voice logs, and recognize photos.</li>
   <li><b>Communicate with you:</b> service notifications, policy updates, and support responses.</li>
   <li><b>Improve our product:</b> analyze aggregated, anonymized usage patterns to improve features and fix bugs.</li>
   <li><b>Ensure security:</b> detect and prevent fraud, abuse, or unauthorized access.</li>
@@ -111,11 +114,11 @@ b{font-weight:600}
 <tr><td>Alibaba Cloud (Aliyun)</td><td>Server hosting, data storage</td><td>All data (encrypted)</td><td>China (for CN users)</td></tr>
 <tr><td>Amazon Web Services (AWS)</td><td>Server hosting, data storage</td><td>All data (encrypted)</td><td>Singapore (for global users)</td></tr>
 <tr><td>Apple App Store / Google Play</td><td>App distribution</td><td>None</td><td>USA / Global</td></tr>
-<tr><td>DeepSeek</td><td>AI language analysis: health insights, symptom interpretation, personalized suggestions, chat responses</td><td>Health-related text you log or ask about (pseudonymized; no name, email, or account identifiers)</td><td>China</td></tr>
-<tr><td>Alibaba Cloud Model Studio (DashScope)</td><td>AI speech and vision processing: voice-log transcription, meal photo and hormone report photo analysis</td><td>Voice recordings, meal photos, hormone report photos (pseudonymized; audio is transcribed and not retained)</td><td>China</td></tr>
+<tr><td>DeepSeek</td><td>AI language analysis: health insights, symptom interpretation, personalized suggestions, chat responses</td><td>De-identified summaries of cycle, sleep, stress, and ring physiological trends; logged symptoms/notes and AI chat messages (pseudonymized; no name, email, phone number, or account ID)</td><td>China</td></tr>
+<tr><td>Alibaba Cloud Model Studio (DashScope)</td><td>AI speech, vision, and hosted language processing: voice-log transcription, meal photo and lab report photo analysis, and language analysis for international accounts</td><td>Voice recordings (transcribed only and not retained), meal photos, and lab report photos you submit; de-identified text/trend summaries for international accounts (pseudonymized; no name, email, phone number, or account ID)</td><td>United States / China (by account region)</td></tr>
 </table>
-<p>All third-party processors are bound by data processing agreements (DPAs) that require them to protect your data in accordance with this policy and applicable law.</p>
-<p><b>About AI processing:</b> AI features send only the minimum content needed for the specific analysis, linked to a pseudonymous identifier rather than your name or contact details. Before we first send your data for AI processing, the app separately explains the data categories and named providers and asks for your permission. You can withdraw permission at any time in <b>Profile → AI Data Processing</b>; withdrawal stops future AI processing without affecting ring data, cycle logging, or other non-AI features. AI outputs are wellness insights only and do not constitute medical advice; we do not use AI to make decisions that produce legal or similarly significant effects on you (GDPR Art. 22). AI language analysis is provided by DeepSeek, and speech and image processing is provided by Alibaba Cloud Model Studio (DashScope). For accounts outside mainland China, necessary data may be transferred to these providers in China for processing; any restricted transfer is handled as described in Section 6.</p>
+<p>All third-party service providers and data processors with whom we share personal data are contractually bound by data processing agreements (DPAs) that require them to <b>provide the same or equal protection of personal data as stated in this Privacy Policy</b> and applicable law, and strictly prohibit them from using your data for AI model training, advertising, cross-app tracking, or sale.</p>
+<p><b>About AI processing:</b> AI features send only the minimum content needed for the specific analysis, with your name, email, phone number, and account ID removed and contact/ID numbers in free text redacted beforehand. Before we first send any personal data to a third-party AI service, the App displays a dedicated in-app permission screen disclosing what data will be sent, identifying the named providers (<b>DeepSeek</b> and <b>Alibaba Cloud Model Studio / DashScope</b>), and asking for your explicit permission. You can withdraw permission at any time in <b>Profile → Privacy &amp; Data → AI Data Processing</b>; withdrawal immediately stops future AI data sharing without affecting ring syncing, cycle predictions, charts, or manual logging. AI outputs are wellness insights only and do not constitute medical advice; we do not use AI to make decisions that produce legal or similarly significant effects on you (GDPR Art. 22).</p>
 
 <h2>6. International Data Transfers</h2>
 <p>Your data is stored in the region determined at account creation:</p>
@@ -223,8 +226,8 @@ b{font-weight:600}
 </tr>
 <tr>
   <td><b>用户生成内容</b>（敏感个人信息）</td>
-  <td>症状笔记、语音记录（转写）、饮食照片、激素报告照片</td>
-  <td>症状追踪、饮食分析、健康档案</td>
+  <td>症状笔记、AI 对话消息、语音记录（转写）、饮食照片、激素/检测报告照片</td>
+  <td>症状追踪、AI 问答、饮食分析、健康档案</td>
   <td>非必要（用户自愿提供）</td>
 </tr>
 <tr>
@@ -241,6 +244,8 @@ b{font-weight:600}
 </tr>
 </table>
 
+<p><b>数据收集方式：</b>（1）<b>你主动提供：</b>注册登录、填写个人资料、记录经期与症状、发送 AI 对话、录制语音打卡或上传饮食/报告照片时由你主动输入或提交；（2）<b>连接设备或服务同步：</b>配对佩戴 CURV 智能戒指后经蓝牙同步，或在你明确授权后从 Apple HealthKit 读取；（3）<b>应用运行自动采集：</b>App 运行过程中自动记录必要的设备参数、交互事件与崩溃诊断日志。</p>
+
 <p><b>购买信息：</b>当前版本不提供 App 内购买或订阅，我们不会收集购买或订阅信息。</p>
 
 <h2>3. 敏感个人信息特别说明</h2>
@@ -256,6 +261,7 @@ b{font-weight:600}
 <h2>4. 数据用途</h2>
 <ul>
   <li><b>提供核心功能：</b>周期预测、睡眠与压力分析、症状洞察、个性化建议、健康实验、戒指数据同步。</li>
+  <li><b>提供可选的 AI 功能（需征得你的单独授权）：</b>在获得你的明确许可后，将去标识化的健康趋势摘要、症状与对话文本、语音录音或你主动提交的饮食/报告照片发送给具名的第三方 AI 服务商（DeepSeek 与阿里云百炼 DashScope），仅用于生成洞察建议、回复问答、转写语音及识别图片。</li>
   <li><b>服务通知：</b>政策更新通知、客服响应。</li>
   <li><b>产品改进：</b>分析匿名化、聚合后的使用数据以改进功能和修复问题。</li>
   <li><b>安全保障：</b>防范欺诈、滥用和未授权访问。</li>
@@ -278,11 +284,11 @@ b{font-weight:600}
 <tr><td>阿里云</td><td>服务器托管、数据存储</td><td>全部数据（加密传输与存储）</td><td>中国（面向中国用户）</td></tr>
 <tr><td>Amazon Web Services (AWS)</td><td>服务器托管、数据存储</td><td>全部数据（加密传输与存储）</td><td>新加坡（面向海外用户）</td></tr>
 <tr><td>Apple App Store / Google Play</td><td>应用分发</td><td>无</td><td>美国/全球</td></tr>
-<tr><td>DeepSeek</td><td>AI 语言分析：健康洞察、症状解读、个性化建议、对话回复</td><td>你记录或咨询的健康相关文本（化名处理，不含姓名、邮箱等身份信息）</td><td>中国</td></tr>
-<tr><td>阿里云百炼 DashScope</td><td>AI 语音与图像处理：语音打卡转写、饮食照片与激素报告照片解析</td><td>语音录音、饮食照片、激素报告照片（化名处理；音频仅用于转写不留存）</td><td>中国</td></tr>
+<tr><td>DeepSeek（深度求索）</td><td>AI 语言分析：健康洞察、症状解读、个性化建议、对话回复</td><td>去标识化的周期、睡眠、压力与戒指生理趋势摘要；你记录的症状备注与 AI 对话文本（已移除姓名、邮箱、手机号及账号 ID）</td><td>中国</td></tr>
+<tr><td>阿里云百炼（Alibaba Cloud Model Studio / DashScope）</td><td>AI 语音、图像及海外托管语言处理：语音打卡转写、饮食与检测报告照片解析，以及海外账号的语言分析</td><td>你主动提交的语音录音（仅用于转写，音频不留存）、饮食照片、检测报告照片；海外账号的去标识化文本与趋势摘要（已移除姓名、邮箱、手机号及账号 ID）</td><td>美国 / 中国（按账号所属区域）</td></tr>
 </table>
-<p>所有第三方处理者均受数据处理协议约束，须按照本政策及适用法律保护你的数据。我们不会向上述目的之外的第三方提供你的个人信息。</p>
-<p><b>关于 AI 处理：</b>AI 功能仅发送完成具体分析所需的最小内容，且仅关联化名标识符而非你的姓名或联系方式。首次向 AI 服务商发送数据前，App 会单独说明发送的数据类别和具体服务商，并征求你的明确许可。你可以随时在<b>「我的 → AI 数据处理」</b>撤回授权；撤回后停止后续 AI 处理，不影响戒指数据、周期记录及其他非 AI 功能。AI 输出仅为健康生活参考，不构成医疗建议；我们不会利用 AI 做出对你权益有重大影响的自动化决策。AI 语言分析由 DeepSeek 提供，语音与图像处理由阿里云百炼 DashScope 提供。境外账号的必要数据可能传输至上述位于中国的服务商进行处理，涉及跨境传输时按第 7 节执行。</p>
+<p>我们共享数据的所有第三方服务商与受托处理者均受数据处理协议（DPA）约束，须<b>对你的个人信息提供与本隐私政策所述相同或同等的保护标准（same or equal protection）</b>并遵守适用法律，严禁将你的数据用于训练 AI 模型、广告投放、跨应用追踪或出售。我们不会向上述目的之外的第三方提供你的个人信息。</p>
+<p><b>关于 AI 处理：</b>AI 功能仅发送完成具体分析所需的最小内容，并在发送前移除姓名、邮箱、手机号和账号 ID，同时对自由文本中的联系方式和证件号进行脱敏替换。首次向第三方 AI 服务商发送数据前，App 会通过独立授权页面明确告知发送的数据内容与具体服务商名称（<b>DeepSeek</b> 与 <b>阿里云百炼 DashScope</b>），并征得你的明确许可。你可以随时在<b>「我的 → 隐私与数据 → AI 数据处理」</b>撤回授权；撤回后立即停止后续 AI 数据发送，不影响戒指同步、周期预测、图表查看及手动记录等非 AI 功能。AI 输出仅为健康生活参考，不构成医疗建议；我们不会利用 AI 做出对你权益有重大影响的自动化决策。</p>
 
 <h2>7. 数据存储与跨境传输</h2>
 <p><b>存储位置：</b></p>
@@ -365,8 +371,8 @@ function switchLang(lang) {
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
   document.getElementById('page-title').textContent = lang === 'zh' ? 'CURV 隐私政策' : 'CURV Privacy Policy';
   document.getElementById('page-meta').textContent = lang === 'zh'
-    ? '最近更新：2026年11月9日 · 生效日期：2026年11月9日'
-    : 'Last updated: 2026-11-09 · Effective: 2026-11-09';
+    ? '最近更新：2026年12月5日 · 生效日期：2026年12月5日'
+    : 'Last updated: 2026-12-05 · Effective: 2026-12-05';
 }
 (function() {
   var lang = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
