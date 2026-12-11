@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "registry_version": "2026.11.0",
-  "generated_at": "2026-11-28T22:11:12+00:00",
-  "last_updated": "2026-11-29",
+  "registry_version": "2026.12.1",
+  "generated_at": "2026-12-11T15:43:57+00:00",
+  "last_updated": "2026-12-11",
   "groups": [
     {
       "key": "sleep",
@@ -51,6 +51,13 @@
       "title": {
         "en": "Menstrual Cycle",
         "zh": "月经周期"
+      }
+    },
+    {
+      "key": "fibroid",
+      "title": {
+        "en": "Uterine Fibroids",
+        "zh": "子宫肌瘤"
       }
     },
     {
@@ -186,6 +193,11 @@
         "en": "PCOS",
         "zh": "多囊卵巢综合征 (PCOS)"
       }
+    },
+    {
+      "key": "fibroid",
+      "group": "fibroid",
+      "title": null
     },
     {
       "key": "nutrition",
@@ -985,6 +997,216 @@
       },
       "sections": [
         "symptoms"
+      ]
+    },
+    {
+      "public_id": "nice-ng23-menopause-2024",
+      "title": {
+        "en": "Menopause: identification and management (NICE guideline NG23)",
+        "zh": "绝经：识别与管理（NICE 指南 NG23）"
+      },
+      "organization": "NICE",
+      "year": "2024",
+      "url": "https://www.nice.org.uk/guidance/ng23",
+      "citation": {
+        "en": "National Institute for Health and Care Excellence (NICE). Menopause: identification and management. NICE guideline NG23. Updated 2024.",
+        "zh": "英国国家卫生与临床优化研究所（NICE）.《绝经：识别与管理》NICE 指南 NG23，2024 年更新。"
+      },
+      "preview": {
+        "en": "NICE guidance on identifying perimenopause/menopause from symptoms and managing vasomotor symptoms, sleep problems and mood changes.",
+        "zh": "NICE 关于根据症状识别围绝经/绝经，以及管理潮热、睡眠问题与情绪变化的指南。"
+      },
+      "sections": [
+        "menopause"
+      ]
+    },
+    {
+      "public_id": "nams-2023-nonhormone-vms",
+      "title": {
+        "en": "The 2023 nonhormone therapy position statement of The North American Menopause Society",
+        "zh": "北美绝经学会 2023 非激素治疗立场声明"
+      },
+      "organization": "NAMS",
+      "year": "2023",
+      "url": "https://doi.org/10.1097/GME.0000000000002200",
+      "citation": {
+        "en": "The North American Menopause Society. The 2023 nonhormone therapy position statement of The North American Menopause Society. Menopause. 2023;30(6):573-590. doi:10.1097/GME.0000000000002200.",
+        "zh": "北美绝经学会（NAMS）. 2023 非激素治疗立场声明.《Menopause》2023;30(6):573-590。"
+      },
+      "preview": {
+        "en": "NAMS evidence review of nonhormone options for menopause-associated vasomotor symptoms, including sleep and mood context.",
+        "zh": "NAMS 关于围绝经血管舒缩症状非激素治疗的循证立场声明，涉及睡眠与情绪背景。"
+      },
+      "sections": [
+        "menopause"
+      ]
+    },
+    {
+      "public_id": "swan-2023-palpitations-menopause",
+      "title": {
+        "en": "Palpitations across the menopause transition in SWAN: trajectories, characteristics, and associations with subclinical cardiovascular disease",
+        "zh": "SWAN 研究中围绝经期心悸的轨迹、特征及与亚临床心血管病的关联"
+      },
+      "organization": "Menopause (SWAN)",
+      "year": "2023",
+      "url": "https://doi.org/10.1097/GME.0000000000002082",
+      "citation": {
+        "en": "Carpenter JS, Cortés YI, Tisdale JE, Sheng Y, Jackson EA, Barinas-Mitchell E, Thurston RC. Palpitations across the menopause transition in SWAN: trajectories, characteristics, and associations with subclinical cardiovascular disease. Menopause. 2023;30(1):18-27. doi:10.1097/GME.0000000000002082.",
+        "zh": "Carpenter JS 等. SWAN 研究中围绝经期心悸的轨迹、特征及与亚临床心血管病的关联.《Menopause》2023;30(1):18-27。"
+      },
+      "preview": {
+        "en": "SWAN cohort: about half of women had moderate/high palpitation probability across perimenopause/early postmenopause; palpitations were associated with VMS, depressive symptoms, perceived stress and sleep problems, not subclinical CVD.",
+        "zh": "SWAN 队列：约一半女性在围绝经至绝经早期处于中等/高概率心悸轨迹；心悸与潮热、抑郁症状、感知压力和睡眠问题相关，未发现与亚临床心血管病关联。"
+      },
+      "sections": [
+        "menopause"
+      ]
+    },
+    {
+      "public_id": "menopause-brain-fog-review-2026",
+      "title": {
+        "en": "Menopause-related brain fog as a midlife window in women's brain aging: toward ecologically valid measurement and digital phenotyping",
+        "zh": "围绝经相关脑雾：女性中年脑健康窗口与生态化测量"
+      },
+      "organization": "Frontiers in Human Neuroscience",
+      "year": "2026",
+      "url": "https://doi.org/10.3389/fnhum.2026.1814092",
+      "citation": {
+        "en": "Gazerani P. Menopause-related brain fog as a midlife window in women's brain aging: toward ecologically valid measurement and digital phenotyping. Front Hum Neurosci. 2026;20:1814092. doi:10.3389/fnhum.2026.1814092.",
+        "zh": "Gazerani P. 围绝经相关脑雾：女性中年脑健康窗口与生态化测量.《Front Hum Neurosci》2026;20:1814092。"
+      },
+      "preview": {
+        "en": "Review: subjective cognitive complaints/'brain fog' are common during the menopause transition; objective changes are typically mild and variable, distinct from dementia, and definitions remain inconsistent.",
+        "zh": "综述：围绝经期主观认知抱怨/脑雾常见；客观认知变化通常轻微且可变，与痴呆不同，定义和测量仍不统一。"
+      },
+      "sections": [
+        "menopause"
+      ]
+    },
+    {
+      "public_id": "acog-cpg-4-perinatal-mental-health-2023",
+      "title": {
+        "en": "Screening and Diagnosis of Mental Health Conditions During Pregnancy and Postpartum: ACOG Clinical Practice Guideline No. 4",
+        "zh": "孕期与产后心理健康状况的筛查与诊断：ACOG 临床实践指南第 4 号"
+      },
+      "organization": "ACOG",
+      "year": "2023",
+      "url": "https://doi.org/10.1097/AOG.0000000000005200",
+      "citation": {
+        "en": "American College of Obstetricians and Gynecologists. Screening and Diagnosis of Mental Health Conditions During Pregnancy and Postpartum: ACOG Clinical Practice Guideline No. 4. Obstet Gynecol. 2023;141(6):1232-1261. doi:10.1097/AOG.0000000000005200.",
+        "zh": "美国妇产科医师学会（ACOG）. 孕期与产后心理健康状况的筛查与诊断：ACOG 临床实践指南第 4 号.《Obstet Gynecol》2023;141(6):1232-1261。"
+      },
+      "preview": {
+        "en": "ACOG guideline on perinatal screening and diagnosis for depression, anxiety, bipolar disorder, suicidality and postpartum psychosis; positive screens require diagnostic follow-up.",
+        "zh": "ACOG 关于围产期抑郁、焦虑、双相、自杀风险和产后精神病筛查与诊断的指南；筛查阳性需进一步诊断评估。"
+      },
+      "sections": [
+        "postpartum"
+      ]
+    },
+    {
+      "public_id": "levis-2020-epds-meta-analysis",
+      "title": {
+        "en": "Accuracy of the Edinburgh Postnatal Depression Scale (EPDS) for screening to detect major depression among pregnant and postpartum women: systematic review and meta-analysis of individual participant data",
+        "zh": "爱丁堡产后抑郁量表（EPDS）筛查孕期与产后重性抑郁的准确性：个体参与者数据系统综述与 Meta 分析"
+      },
+      "organization": "BMJ",
+      "year": "2020",
+      "url": "https://doi.org/10.1136/bmj.m4022",
+      "citation": {
+        "en": "Levis B, Negeri Z, Sun Y, Benedetti A, Thombs BD; DEPRESsion Screening Data (DEPRESSD) EPDS Group. Accuracy of the Edinburgh Postnatal Depression Scale (EPDS) for screening to detect major depression among pregnant and postpartum women: systematic review and meta-analysis of individual participant data. BMJ. 2020;371:m4022. doi:10.1136/bmj.m4022.",
+        "zh": "Levis B 等. 爱丁堡产后抑郁量表（EPDS）筛查孕期与产后重性抑郁的准确性：个体参与者数据系统综述与 Meta 分析.《BMJ》2020;371:m4022。"
+      },
+      "preview": {
+        "en": "IPD meta-analysis: EPDS cutoff >=11 maximized combined sensitivity/specificity; >=10 had sensitivity 0.85/specificity 0.84; >=11 0.81/0.88; >=13 0.66/0.95.",
+        "zh": "个体参与者数据 Meta 分析：EPDS cutoff ≥11 综合敏感度/特异度最佳；≥10 敏感度 0.85/特异度 0.84；≥11 为 0.81/0.88；≥13 为 0.66/0.95。"
+      },
+      "sections": [
+        "postpartum"
+      ]
+    },
+    {
+      "public_id": "uspstf-perinatal-depression-prevention-2019",
+      "title": {
+        "en": "Interventions to Prevent Perinatal Depression: US Preventive Services Task Force Recommendation Statement",
+        "zh": "预防围产期抑郁的干预：美国预防服务工作组推荐声明"
+      },
+      "organization": "USPSTF",
+      "year": "2019",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/perinatal-depression-preventive-interventions",
+      "citation": {
+        "en": "US Preventive Services Task Force. Interventions to Prevent Perinatal Depression: US Preventive Services Task Force Recommendation Statement. JAMA. 2019;321(6):580-587. doi:10.1001/jama.2019.0007.",
+        "zh": "美国预防服务工作组（USPSTF）. 预防围产期抑郁的干预：USPSTF 推荐声明.《JAMA》2019;321(6):580-587。"
+      },
+      "preview": {
+        "en": "USPSTF B recommendation: provide or refer pregnant/postpartum persons at increased risk of perinatal depression to counseling interventions (CBT/IPT); risk factors include depression history, current symptoms, low income, IPV, anxiety.",
+        "zh": "USPSTF B 级推荐：对围产期抑郁高风险孕妇/产后人群提供或转介心理咨询（CBT/IPT）；风险因素包括抑郁史、当前抑郁症状、低收入、亲密伴侣暴力和焦虑症状。"
+      },
+      "sections": [
+        "postpartum"
+      ]
+    },
+    {
+      "public_id": "acog-uterine-fibroids-faq",
+      "title": {
+        "en": "Uterine Fibroids (Patient FAQ)",
+        "zh": "子宫肌瘤（患者科普）"
+      },
+      "organization": "ACOG",
+      "year": "2026",
+      "url": "https://www.acog.org/womens-health/faqs/uterine-fibroids",
+      "citation": {
+        "en": "American College of Obstetricians and Gynecologists (ACOG). \"Uterine Fibroids.\" Patient FAQ, accessed 2026-12-11.",
+        "zh": "美国妇产科医师学会 (ACOG).《Uterine Fibroids》患者科普，访问日期 2026-12-11。"
+      },
+      "preview": {
+        "en": "ACOG patient FAQ on uterine fibroids: symptoms, assessment and management options.",
+        "zh": "ACOG 子宫肌瘤患者科普：症状、评估与处理选项。"
+      },
+      "sections": [
+        "fibroid"
+      ]
+    },
+    {
+      "public_id": "figo-aub-classification-2018",
+      "title": {
+        "en": "The two FIGO systems for normal and abnormal uterine bleeding symptoms and classification of causes of abnormal uterine bleeding in the reproductive years: 2018 revisions",
+        "zh": "FIGO 正常与异常子宫出血症状及病因分类系统：2018 年修订"
+      },
+      "organization": "FIGO",
+      "year": "2018",
+      "url": "https://doi.org/10.1002/ijgo.12666",
+      "citation": {
+        "en": "Munro MG, Critchley HOD, Fraser IS; FIGO Menstrual Disorders Committee. \"The two FIGO systems for normal and abnormal uterine bleeding symptoms and classification of causes of abnormal uterine bleeding in the reproductive years: 2018 revisions.\" International Journal of Gynecology & Obstetrics, 2018; 143(3):393-408.",
+        "zh": "Munro MG, Critchley HOD, Fraser IS；FIGO 月经失调委员会.《FIGO 正常与异常子宫出血症状及病因分类系统：2018 年修订》.《International Journal of Gynecology & Obstetrics》2018; 143(3):393-408。"
+      },
+      "preview": {
+        "en": "FIGO terminology for abnormal uterine bleeding and the leiomyoma (AUB-L) subclassification system.",
+        "zh": "FIGO 异常子宫出血术语体系与肌瘤（AUB-L）分型系统。"
+      },
+      "sections": [
+        "fibroid"
+      ]
+    },
+    {
+      "public_id": "nice-ng88-heavy-menstrual-bleeding",
+      "title": {
+        "en": "Heavy menstrual bleeding: assessment and management (NICE guideline NG88)",
+        "zh": "月经过多：评估与处理（NICE 指南 NG88）"
+      },
+      "organization": "NICE",
+      "year": "2018",
+      "url": "https://www.nice.org.uk/guidance/ng88",
+      "citation": {
+        "en": "National Institute for Health and Care Excellence (NICE). \"Heavy menstrual bleeding: assessment and management.\" NICE guideline NG88, 2018 (updated 2020).",
+        "zh": "英国国家卫生与临床优化研究所 (NICE).《月经过多：评估与处理》NICE 指南 NG88，2018 年（2020 年更新）。"
+      },
+      "preview": {
+        "en": "NICE guidance on assessing heavy menstrual bleeding and when to consider blood tests and further evaluation.",
+        "zh": "NICE 关于月经过多评估、血液检查与进一步检查时机的指南。"
+      },
+      "sections": [
+        "fibroid"
       ]
     }
   ]
