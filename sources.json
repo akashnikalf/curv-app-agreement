@@ -12,20 +12,6 @@
       }
     },
     {
-      "key": "heart",
-      "title": {
-        "en": "Heart Rate & HRV",
-        "zh": "心率与 HRV"
-      }
-    },
-    {
-      "key": "spo2",
-      "title": {
-        "en": "Blood Oxygen (SpO2)",
-        "zh": "血氧 (SpO2)"
-      }
-    },
-    {
       "key": "temp",
       "title": {
         "en": "Body Temperature & Ovulation",
@@ -133,27 +119,6 @@
         "en": "Breathing Rate During Sleep",
         "zh": "睡眠呼吸率"
       }
-    },
-    {
-      "key": "heart.resting",
-      "group": "heart",
-      "title": {
-        "en": "Resting Heart Rate",
-        "zh": "静息心率"
-      }
-    },
-    {
-      "key": "heart.hrv",
-      "group": "heart",
-      "title": {
-        "en": "Heart Rate Variability (HRV)",
-        "zh": "心率变异性 (HRV)"
-      }
-    },
-    {
-      "key": "spo2",
-      "group": "spo2",
-      "title": null
     },
     {
       "key": "temp.ovulation",
@@ -323,90 +288,6 @@
       },
       "sections": [
         "sleep.breathing"
-      ]
-    },
-    {
-      "public_id": "aha-heart-rate-pulse",
-      "title": {
-        "en": "All About Heart Rate (Pulse)",
-        "zh": "关于心率（脉搏）"
-      },
-      "organization": "AHA",
-      "year": "",
-      "url": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse",
-      "citation": {
-        "en": "American Heart Association (AHA). \"All About Heart Rate (Pulse).\"",
-        "zh": "美国心脏协会 (AHA). \"All About Heart Rate (Pulse).\""
-      },
-      "preview": {
-        "en": "AHA overview of heart rate and pulse.",
-        "zh": "美国心脏协会关于静息心率与脉搏的科普说明。"
-      },
-      "sections": [
-        "heart.resting"
-      ]
-    },
-    {
-      "public_id": "esc-naspe-hrv-1996",
-      "title": {
-        "en": "Heart rate variability: standards of measurement, physiological interpretation and clinical use",
-        "zh": "心率变异性：测量标准、生理解释与临床应用"
-      },
-      "organization": "ESC / NASPE",
-      "year": "1996",
-      "url": "https://doi.org/10.1161/01.CIR.93.5.1043",
-      "citation": {
-        "en": "Task Force of the European Society of Cardiology and the North American Society of Pacing and Electrophysiology. \"Heart rate variability: standards of measurement, physiological interpretation and clinical use.\" Circulation, 1996; 93(5):1043-65.",
-        "zh": "欧洲心脏病学会工作组. \"Heart rate variability: standards of measurement, physiological interpretation and clinical use.\"《Circulation》1996; 93(5):1043-65."
-      },
-      "preview": {
-        "en": "International consensus standards for HRV measurement and interpretation.",
-        "zh": "心率变异性测量与解释的国际共识标准。"
-      },
-      "sections": [
-        "heart.hrv"
-      ]
-    },
-    {
-      "public_id": "shaffer-ginsberg-hrv-2017",
-      "title": {
-        "en": "An Overview of Heart Rate Variability Metrics and Norms",
-        "zh": "心率变异性指标与常模概述"
-      },
-      "organization": "Frontiers in Public Health",
-      "year": "2017",
-      "url": "https://doi.org/10.3389/fpubh.2017.00258",
-      "citation": {
-        "en": "Shaffer F, Ginsberg JP. \"An Overview of Heart Rate Variability Metrics and Norms.\" Frontiers in Public Health, 2017; 5:258.",
-        "zh": "Shaffer F, Ginsberg JP. \"An Overview of Heart Rate Variability Metrics and Norms.\"《Frontiers in Public Health》2017; 5:258."
-      },
-      "preview": {
-        "en": "Review of HRV metrics and population norms.",
-        "zh": "心率变异性指标与人群常模的综述。"
-      },
-      "sections": [
-        "heart.hrv"
-      ]
-    },
-    {
-      "public_id": "who-pulse-oximetry-manual-2011",
-      "title": {
-        "en": "Pulse Oximetry Training Manual",
-        "zh": "脉搏血氧仪培训手册"
-      },
-      "organization": "WHO",
-      "year": "2011",
-      "url": "https://www.who.int/publications/i/item/9789241501132",
-      "citation": {
-        "en": "World Health Organization (WHO). Pulse Oximetry Training Manual, 2011. Normal SpO2 >= 95%.",
-        "zh": "世界卫生组织 (WHO).《脉搏血氧仪培训手册》2011 年。正常 SpO2 >= 95%。"
-      },
-      "preview": {
-        "en": "WHO pulse oximetry training manual with normal SpO2 reference.",
-        "zh": "WHO 脉搏血氧仪培训手册，含正常 SpO2 参考。"
-      },
-      "sections": [
-        "spo2"
       ]
     },
     {
@@ -913,48 +794,6 @@
       },
       "sections": [
         "adolescent"
-      ]
-    },
-    {
-      "public_id": "kim-2018-stress-hrv",
-      "title": {
-        "en": "Stress and Heart Rate Variability: A Meta-Analysis and Review of the Literature",
-        "zh": "压力与心率变异性：Meta 分析与文献综述"
-      },
-      "organization": "Psychiatry Investigation",
-      "year": "2018",
-      "url": "https://doi.org/10.30773/pi.2017.08.17",
-      "citation": {
-        "en": "Kim HG, Cheon EJ, Bai DS, Lee YH, Koo BH. \"Stress and Heart Rate Variability: A Meta-Analysis and Review of the Literature.\" Psychiatry Investigation, 2018; 15(3):235-45.",
-        "zh": "Kim HG 等. \"Stress and Heart Rate Variability: A Meta-Analysis and Review of the Literature.\"《Psychiatry Investigation》2018; 15(3):235-45."
-      },
-      "preview": {
-        "en": "Meta-analysis and review of stress and heart rate variability.",
-        "zh": "压力与心率变异性的 Meta 分析综述。"
-      },
-      "sections": [
-        "stress"
-      ]
-    },
-    {
-      "public_id": "thayer-2012-hrv-neuroimaging",
-      "title": {
-        "en": "A meta-analysis of heart rate variability and neuroimaging studies",
-        "zh": "心率变异性与神经影像研究的 Meta 分析"
-      },
-      "organization": "Neuroscience & Biobehavioral Reviews",
-      "year": "2012",
-      "url": "https://doi.org/10.1016/j.neubiorev.2011.11.009",
-      "citation": {
-        "en": "Thayer JF, Ahs F, Fredrikson M, Sollers JJ, Wager TD. \"A meta-analysis of heart rate variability and neuroimaging studies: implications for heart rate variability as a marker of stress and health.\" Neuroscience & Biobehavioral Reviews, 2012; 36(2):747-56.",
-        "zh": "Thayer JF 等. \"A meta-analysis of heart rate variability and neuroimaging studies.\"《Neuroscience & Biobehavioral Reviews》2012; 36(2):747-56."
-      },
-      "preview": {
-        "en": "Meta-analysis of HRV and neuroimaging studies.",
-        "zh": "心率变异性与神经影像研究的 Meta 分析。"
-      },
-      "sections": [
-        "stress"
       ]
     },
     {
